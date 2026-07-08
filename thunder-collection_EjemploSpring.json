@@ -1,0 +1,118 @@
+{
+  "clientName": "Thunder Client",
+  "collectionName": "EjemploSpring CRUD",
+  "collectionId": "ejemplospring-crud-collection-id",
+  "dateExported": "2026-07-08T19:46:00.000Z",
+  "version": "1.2",
+  "folders": [],
+  "requests": [
+    {
+      "containerId": "",
+      "sortNum": 10000,
+      "headers": [],
+      "colId": "ejemplospring-crud-collection-id",
+      "_id": "req-hola",
+      "url": "http://localhost:8080/hola",
+      "method": "GET",
+      "name": "1. GET Hola",
+      "params": []
+    },
+    {
+      "containerId": "",
+      "sortNum": 20000,
+      "headers": [],
+      "colId": "ejemplospring-crud-collection-id",
+      "_id": "req-productos",
+      "url": "http://localhost:8080/productos",
+      "method": "GET",
+      "name": "2. GET Productos (List All)",
+      "params": []
+    },
+    {
+      "containerId": "",
+      "sortNum": 30000,
+      "headers": [],
+      "colId": "ejemplospring-crud-collection-id",
+      "_id": "req-producto-id",
+      "url": "http://localhost:8080/producto?id=1",
+      "method": "GET",
+      "name": "3. GET Producto por ID (BaseDAO)",
+      "params": [
+        {
+          "name": "id",
+          "value": "1",
+          "isPath": false
+        }
+      ]
+    },
+    {
+      "containerId": "",
+      "sortNum": 40000,
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "colId": "ejemplospring-crud-collection-id",
+      "_id": "req-crear-producto",
+      "url": "http://localhost:8080/producto",
+      "method": "POST",
+      "name": "4. POST Crear Producto",
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"name\": \"Monitor Gamer\",\n  \"precio\": 350.0\n}",
+        "form": []
+      }
+    },
+    {
+      "containerId": "",
+      "sortNum": 50000,
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "colId": "ejemplospring-crud-collection-id",
+      "_id": "req-actualizar-producto",
+      "url": "http://localhost:8080/producto?id=1",
+      "method": "PUT",
+      "name": "5. PUT Actualizar Producto",
+      "params": [
+        {
+          "name": "id",
+          "value": "1",
+          "isPath": false
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"name\": \"Laptop Pro\",\n  \"precio\": 2700.0\n}",
+        "form": []
+      }
+    },
+    {
+      "containerId": "",
+      "sortNum": 60000,
+      "headers": [],
+      "colId": "ejemplospring-crud-collection-id",
+      "_id": "req-eliminar-producto",
+      "url": "http://localhost:8080/producto?id=1",
+      "method": "DELETE",
+      "name": "6. DELETE Eliminar Producto",
+      "params": [
+        {
+          "name": "id",
+          "value": "1",
+          "isPath": false
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "headers": [],
+    "tests": []
+  }
+}
